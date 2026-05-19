@@ -1,1 +1,4 @@
 bananas
+oranges
+tea
+car
